@@ -1,0 +1,125 @@
+/* 🌌 Background */
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: radial-gradient(circle at top, #020617, #000);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+/* 🧠 Title */
+h1 {
+    font-size: 3rem;
+    margin-top: 20px;
+    text-shadow: 0 0 20px cyan;
+}
+
+/* 📊 Level */
+h2 {
+    color: #94a3b8;
+}
+
+/* 🎮 Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+/* 📦 Row */
+.row {
+    display: flex;
+}
+
+/* 🔘 BUTTON BASE */
+.btn {
+    height: 170px;
+    width: 170px;
+    border-radius: 25%;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+/* 🎨 COLORS */
+.red { background: #ef4444; }
+.yellow { background: #facc15; }
+.green { background: #22c55e; }
+.purple { background: #8b5cf6; }
+
+/* ✨ NEON GLOW (IDLE) */
+.red { box-shadow: 0 0 20px #ef4444; }
+.yellow { box-shadow: 0 0 20px #facc15; }
+.green { box-shadow: 0 0 20px #22c55e; }
+.purple { box-shadow: 0 0 20px #8b5cf6; }
+
+/* ⚡ FLASH (GAME) */
+.flash {
+    animation: pulse 0.4s ease;
+    transform: scale(1.1);
+}
+
+/* 👆 USER CLICK */
+.userflash {
+    animation: userPulse 0.3s ease;
+}
+
+/* 🔥 PULSE ANIMATION */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 10px white;
+        transform: scale(1);
+    }
+    50% {
+        box-shadow: 0 0 50px white, 0 0 80px white;
+        transform: scale(1.2);
+    }
+    100% {
+        box-shadow: 0 0 10px white;
+        transform: scale(1);
+    }
+}
+
+/* 🔵 USER PULSE */
+@keyframes userPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+/* 💥 GAME OVER FLASH */
+body.game-over {
+    animation: bgFlash 0.3s;
+}
+
+@keyframes bgFlash {
+    0% { background: red; }
+    100% { background: #000; }
+}
+
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px 20px;
+    background: rgba(0,0,0,0.6);
+    color: #94a3b8;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.footer .right {
+    text-align: right;
+    margin-right: 30px;
+}
+.footer .left {
+    color: #38bdf8;
+    text-shadow: 0 0 10px #38bdf8;
+    text-align: left;
+}
